@@ -1,0 +1,1 @@
+import re,glob;R = re.findall;f, = glob.glob('/input/*');a,b,c,d = eval(next(open(f))).values();open(f.replace('in','out'),'w').write('{"reply":"%s %s %s","remember":["%s"]}'%(a,['rant safe','yay quest hype','rest hug alone'][(b>'b')+(b>'i')],' '.join(R('r:.*(?:%s).*'%'|'.join(R('\w\w\w+',d)+['^']),'\n'.join(c),2)),d))
